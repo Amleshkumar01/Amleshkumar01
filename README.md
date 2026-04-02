@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently learning **django framework**
 
-- 👨‍💻 All of my projects are available at [https://amleshkumar01.github.io/Amleshkumar.gitub.io/](https://amleshkumar01.github.io/Amleshkumar.gitub.io/)
+- 👨‍💻 All of my projects are available at [](amleshkumar.tech)
 
 - 📫 How to reach me **amleshkumar647544@gmail.com**
 
