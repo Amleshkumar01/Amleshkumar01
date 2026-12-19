@@ -1,9 +1,6 @@
 <div align="center">
 
-# Hi, I'm Amlesh Kumar 👋
-
-### B.Tech CSE (4th Year) @ LNCT, Bhopal
-**Cybersecurity · AI/ML · Full-Stack Development**
+<img src="banner.svg" alt="Amlesh Kumar — B.Tech CSE, LNCT Bhopal" width="100%"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-amlesh--kumar23-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amlesh-kumar23)
 [![Website](https://img.shields.io/badge/Website-amleshkumar.tech-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.amleshkumar.tech)
