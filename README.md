@@ -1,17 +1,27 @@
-<h1 align="center">Hi 👋, I'm Amlesh kumar</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+# Hi, I'm Amlesh Kumar 👋
 
-- 🌱 I’m currently learning **django framework**
+**B.Tech CSE (4th Year) @ LNCT, Bhopal** · Cybersecurity & AI/ML enthusiast
 
-- 👨‍💻 All of my projects are available at [](amleshkumar.tech)
-  <a href="https://www.amleshkumar.tech/">amleshkumar.tech</a>
+I build practical tools for students — from placement preparation platforms to cybersecurity awareness apps. Currently focused on cybersecurity, AI/ML, and building products that solve real problems for Indian students.
 
-- 📫 How to reach me **amleshkumar647544@gmail.com**
+## 🚀 Featured Projects
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/amlesh-kumar23" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/amlesh-kumar23" height="30" width="40" /></a>
-</p>
+- **[PlaceNivo](https://github.com/Amleshkumar01/PlaceNivo)** — Free placement preparation for BTech CSE students: DSA, aptitude, resume building, and interview prep.
+- **[CyberGuard-AI](https://github.com/Amleshkumar01/CyberGuard-AI)** — AI-powered cybersecurity project built with Python.
+- **[QuizApp](https://github.com/Amleshkumar01/QuizApp)** — Interactive quiz application built with Python.
+- **[Password-Manager](https://github.com/Amleshkumar01/Password-Manager)** — A password manager for storing credentials securely.
 
+## 🏆 Certifications
 
+- **Certificate Program in AI & ML** — FutureSkills Prime / Nasscom, Gold category, 94% (Nov 2026)
+- **Data Science for Beginners** — FutureSkills Prime / Nasscom, Gold category, 84% (Nov 2026)
 
+## 🛠️ Skills
+
+Python · TypeScript · JavaScript · Java · HTML/CSS · Django · Azure · Cybersecurity Fundamentals · AI/ML Basics
+
+## 📫 Connect with me
+
+- LinkedIn: [linkedin.com/in/amlesh-kumar23](https://www.linkedin.com/in/amlesh-kumar23)
+- Website: [amleshkumar.tech](https://www.amleshkumar.tech)
+- Email: amleshkumar647544@gmail.com
